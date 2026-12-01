@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update this URL if you connect a custom domain on Cloudflare Pages
+Sitemap: https://rafyahamedkhan.pages.dev/sitemap.xml
